@@ -1,0 +1,13 @@
+# Node
+node_modules/
+*.log
+.env
+
+# Vite / React
+dist/
+*.local
+.vscode/
+
+# OS / IDE
+.DS_Store
+.idea/
